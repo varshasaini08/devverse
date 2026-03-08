@@ -1,0 +1,116 @@
+/* ===== PAGE STYLE ===== */
+
+body{
+font-family:Arial, sans-serif;
+margin:0;
+padding:0;
+background:#0a192f;
+color:white;
+text-align:center;
+}
+
+header{
+background:#020c1b;
+padding:20px;
+box-shadow:0 0 10px rgba(0,0,0,0.6);
+}
+
+header h1{
+color:#64ffda;
+}
+
+a{
+color:#64ffda;
+text-decoration:none;
+font-size:18px;
+}
+
+/* ===== ROADMAP CONTAINER ===== */
+
+.roadmap-container{
+position:relative;
+width:100%;
+height:700px;
+margin-top:40px;
+}
+
+/* ===== CURVED ROAD ===== */
+
+svg{
+position:absolute;
+width:100%;
+height:700px;
+}
+
+.road-path{
+fill:none;
+stroke:#1e90ff;
+stroke-width:70;
+stroke-linecap:round;
+opacity:0.7;
+}
+
+/* ===== FLAG STOPS ===== */
+
+.flag{
+position:absolute;
+background:#0f3460;
+padding:15px 25px;
+border-radius:12px;
+box-shadow:0 0 15px #1e90ff;
+cursor:pointer;
+transition:0.3s;
+font-weight:bold;
+}
+
+.flag:hover{
+transform:scale(1.1);
+background:#1e90ff;
+}
+
+/* ===== POSITION FLAGS ALONG CURVE ===== */
+
+.flag1{
+top:80px;
+left:10%;
+}
+
+.flag2{
+top:200px;
+left:25%;
+}
+
+.flag3{
+top:350px;
+left:40%;
+}
+
+.flag4{
+top:450px;
+left:60%;
+}
+
+.flag5{
+top:300px;
+left:75%;
+}
+
+.flag6{
+top:120px;
+left:90%;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+.flag{
+font-size:14px;
+padding:10px 15px;
+}
+
+.road-path{
+stroke-width:40;
+}
+
+}
